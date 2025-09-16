@@ -1,0 +1,84 @@
+{
+  "matches": [
+    {
+      "id": 1,
+      "home": "Atl\u00e9tico Rosa",
+      "away": "Leonas FC",
+      "date": "2025-09-20 16:00",
+      "stadium": "Estadio La Ciudad"
+    },
+    {
+      "id": 2,
+      "home": "Mar de Plata",
+      "away": "Norte Unido",
+      "date": "2025-09-21 18:30",
+      "stadium": "Estadio Central"
+    },
+    {
+      "id": 3,
+      "home": "Valle Stars",
+      "away": "Andes Club",
+      "date": "2025-09-22 15:00",
+      "stadium": "Arena Valle"
+    }
+  ],
+  "players": [
+    {
+      "id": 1,
+      "name": "Mar\u00eda P\u00e9rez",
+      "club": "Atl\u00e9tico Rosa",
+      "rating": 9.2
+    },
+    {
+      "id": 2,
+      "name": "Camila Rojas",
+      "club": "Leonas FC",
+      "rating": 8.9
+    },
+    {
+      "id": 3,
+      "name": "Luc\u00eda G\u00f3mez",
+      "club": "Valle Stars",
+      "rating": 8.7
+    }
+  ],
+  "stadiums": [
+    {
+      "id": 1,
+      "name": "Estadio La Ciudad",
+      "city": "Bogot\u00e1"
+    },
+    {
+      "id": 2,
+      "name": "Estadio Central",
+      "city": "Medell\u00edn"
+    },
+    {
+      "id": 3,
+      "name": "Arena Valle",
+      "city": "Cali"
+    }
+  ],
+  "clubs": [
+    {
+      "code": "AR",
+      "name": "Atl\u00e9tico Rosa"
+    },
+    {
+      "code": "LF",
+      "name": "Leonas FC"
+    },
+    {
+      "code": "MP",
+      "name": "Mar de Plata"
+    },
+    {
+      "code": "VU",
+      "name": "Valle Stars"
+    },
+    {
+      "code": "AC",
+      "name": "Andes Club"
+    }
+  ]
+}
